@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS AI",
+  "description": "Asistente inteligente multimodal futurista con chat y voz en tiempo real, núcleo holográfico interactivo, detección de sacudida, reconocimiento de gestos con MediaPipe Hands y centro de herramientas impulsado por Gemini.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
